@@ -20,4 +20,4 @@ Note: Better not to use class defined in com.guidebee.game.engine. ,the classes 
 
 You can disable auto-import for this package with Android Studio   Settings -> Editor->Auto Import ->Exclude from import and Completion
 
-![Android Studio settings](http://i0.wp.com/www.guidebee.com.au/wordpress/wp-content/uploads/2015/11/autoimport.png "Android Studio settings)
+![Android Studio Settings](http://i0.wp.com/www.guidebee.com.au/wordpress/wp-content/uploads/2015/11/autoimport.png)
